@@ -15,12 +15,13 @@ mec-life-skills-2026/
 ├── .nojekyll           # Ensures clean GitHub Pages serving
 └── videos/
     ├── PUT_VIDEOS_HERE.txt
+    ├── 139530.mp4      # Participant video testimonial (0:30 min)
     ├── 139533.mp4      # Add Prathiba's video testimonial here
     └── 139534.mp4      # Add Logapriya's video testimonial here
 ```
 
 ## Deploy on GitHub Pages
-1. Copy your two videos (`139533.mp4` and `139534.mp4`) into the `videos/` folder.
+1. Copy your three videos (`139530.mp4`, `139533.mp4`, and `139534.mp4`) into the `videos/` folder.
 2. Upload the contents of `mec-life-skills-2026/` to your public repository `mec-life-skills-2026`.
 3. Under **Settings → Pages**, set **Branch** to `main` and `/ (root)`, then click **Save**.
 4. Live URL: `https://srinivethitharamesh207-debug.github.io/mec-life-skills-2026/`

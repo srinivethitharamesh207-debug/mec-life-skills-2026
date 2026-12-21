@@ -1,10 +1,12 @@
-Drop your two student testimonial video files into this folder with these exact names:
+Drop your student testimonial video files into this folder with these exact names:
 
 1. 139533.mp4  (Prathiba — 1:01 min)
 2. 139534.mp4  (Logapriya — 0:51 min)
+3. 139530.mp4  (Participant Testimonial — 0:30 min)
 
-Once placed here, index.html will automatically load and play both videos from:
+Once placed here, index.html will automatically load and play all three videos from:
 - videos/139533.mp4
 - videos/139534.mp4
+- videos/139530.mp4
 
 Tip: GitHub's browser uploader has a 25 MB per-file limit. If either video is larger than 25 MB, either compress it slightly (e.g., 720p MP4) before uploading, or push via GitHub Desktop / Git LFS.
