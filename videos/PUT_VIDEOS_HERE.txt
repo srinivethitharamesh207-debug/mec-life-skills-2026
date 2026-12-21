@@ -2,7 +2,7 @@ Drop your student testimonial video files into this folder with these exact name
 
 1. 139533.mp4  (Prathiba — 1:01 min)
 2. 139534.mp4  (Logapriya — 0:51 min)
-3. 139530.mp4  (Participant Testimonial — 0:30 min)
+3. 139530.mp4  (Gobika — 0:30 min)
 
 Once placed here, index.html will automatically load and play all three videos from:
 - videos/139533.mp4

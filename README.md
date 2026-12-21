@@ -15,7 +15,7 @@ mec-life-skills-2026/
 ├── .nojekyll           # Ensures clean GitHub Pages serving
 └── videos/
     ├── PUT_VIDEOS_HERE.txt
-    ├── 139530.mp4      # Participant video testimonial (0:30 min)
+    ├── 139530.mp4      # Add Gobika's video testimonial here
     ├── 139533.mp4      # Add Prathiba's video testimonial here
     └── 139534.mp4      # Add Logapriya's video testimonial here
 ```
